@@ -625,9 +625,16 @@ details.sect[open]>summary .aside::after{content:" · click to collapse"}
 .tpause:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .tmarquee.paused .ttrack{animation-play-state:paused}
 @media(prefers-reduced-motion:reduce){.tctl{display:none}}
+
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--accent);color:var(--accent-ink,#17160F);font:500 14px var(--font-display);padding:10px 16px;border-radius:10px;text-decoration:none}
+.skip:focus{top:12px;outline:2px solid var(--ink);outline-offset:2px}
+.tools th{text-align:left;font:500 12px var(--font-display);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:0 0 10px;border-bottom:1px solid var(--line)}
+.tools th:first-child{padding-right:16px;width:34%}
+#contact .btn{margin:0 6px 6px 0}
 </style>
 
 <div class="wrap">
+  <a class="skip" href="#work">Skip to content</a>
   <nav class="top" aria-label="Main">
     <a class="brand" href="#top">Welcome to Ananda’s Portfolio!</a>
     <div class="links">
@@ -890,6 +897,7 @@ details.sect[open]>summary .aside::after{content:" · click to collapse"}
     <summary class="head"><h2>Tools</h2><span class="aside">What I use</span><span class="chev" aria-hidden="true"></span></summary>
     <div class="panel">
       <table class="tools">
+        <thead><tr><th scope="col">Tools</th><th scope="col">What I use them for</th></tr></thead>
         <tr><td>Qualtrics, SurveyMonkey, Typeform, Google Forms, MS Forms</td><td>Survey creation, feedback collection, analysis and visualisation of results</td></tr>
         <tr><td>Miro, FigJam</td><td>Brainstorming, ideation, design critiques, collaborative planning, sprints</td></tr>
         <tr><td>Hotjar, Lookback, UserTesting, Maze</td><td>Usability testing</td></tr>
@@ -981,6 +989,7 @@ details.sect[open]>summary .aside::after{content:" · click to collapse"}
       <div>
         <a class="mail" id="mail" href="mailto:anandanadya28@gmail.com">anandanadya28@gmail.com</a>
         <button class="btn" id="copy" type="button">Copy email</button>
+        <a class="btn" href="https://www.linkedin.com/in/anandanadya/" target="_blank" rel="noopener noreferrer">LinkedIn profile ↗</a>
       </div>
     </div>
   </section>
