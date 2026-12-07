@@ -85,6 +85,7 @@ nav.top .links .btn { white-space: nowrap; }
 .marquee { overflow: hidden; background: var(--card); border-radius: 18px; padding: 26px 0; margin-block: 8px 0; border: 1px solid var(--line); }
 .marquee-track { display: flex; width: max-content; gap: 34px; animation: slide 60s linear infinite; font-family: var(--font-serif); text-transform: uppercase; font-size: 22px; letter-spacing: .02em; }
 .marquee-track span { white-space: nowrap; }
+.marquee-track i::before { content: "✦"; content: "✦" / ""; color: var(--accent-text); font-style: normal; }
 @keyframes slide { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
 
@@ -287,7 +288,7 @@ a.proj .btn { cursor: pointer; }
 .hl { color: var(--accent-text); }
 .sep { color: var(--accent-text); margin: 0 .4em; font-size: .8em; }
 .hero .status { font-size: 15px; }
-.head h2::before { content: "✦"; color: var(--accent-text); margin-right: .45em; font-size: .7em; vertical-align: .12em; }
+.head h2::before { content: "✦"; content: "✦" / ""; color: var(--accent-text); margin-right: .45em; font-size: .7em; vertical-align: .12em; }
 .stat .n { color: var(--accent-text); }
 .pcard .big { color: var(--accent-text); }
 .pcard .open { color: var(--accent-text); }
@@ -639,6 +640,7 @@ details.sect[open]>summary .aside::after{content:" · click to collapse"}
 @media(prefers-reduced-motion:reduce){.tctl{display:none}}
 
 .skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--accent);color:var(--accent-ink,#17160F);font:500 14px var(--font-display);padding:10px 16px;border-radius:10px;text-decoration:none}
+#main:focus{outline:none}
 .skip:focus{top:12px;outline:2px solid var(--ink);outline-offset:2px}
 .tools th{text-align:left;font:500 12px var(--font-display);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:0 0 10px;border-bottom:1px solid var(--line)}
 .tools th:first-child{padding-right:16px;width:34%}
@@ -663,7 +665,7 @@ details.sect[open]>summary .aside::after{content:" · click to collapse"}
 </style>
 
 <div class="wrap">
-  <a class="skip" href="#work">Skip to content</a>
+  <a class="skip" href="#main">Skip to content</a>
   <nav class="top" aria-label="Main">
     <a class="brand" href="#top">Welcome to Ananda’s Portfolio!</a>
     <div class="links">
@@ -690,6 +692,8 @@ details.sect[open]>summary .aside::after{content:" · click to collapse"}
     <figure class="hero-fig"><img class="hero-logo" alt="Illustration of Ananda working on a laptop in a cosy room with a Prague poster, bookshelves and a cat" src="media/a325ab6e2e.webp"><figcaption>Illustration by <a href="https://shaneyzoyafiandi.fly.dev/" target="_blank" rel="noopener noreferrer">Shaney Zoya Fiandi</a>, 2024</figcaption></figure>
   </header>
 
+  <main id="main" tabindex="-1">
+
   <section class="glance" id="glance" aria-labelledby="gl-k">
     <p class="gl-k" id="gl-k">Proof in 10 seconds</p>
     <div class="gl-grid">
@@ -702,8 +706,7 @@ details.sect[open]>summary .aside::after{content:" · click to collapse"}
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>Consumer insights</span><span>✦</span><span>Market research</span><span>✦</span><span>UX research</span><span>✦</span><span>Product</span><span>✦</span><span>Digital strategy</span><span>✦</span><span>Cross-cultural insights</span><span>✦</span><span>Service design</span><span>✦</span>
-      <span>Consumer insights</span><span>✦</span><span>Market research</span><span>✦</span><span>UX research</span><span>✦</span><span>Product</span><span>✦</span><span>Digital strategy</span><span>✦</span><span>Cross-cultural insights</span><span>✦</span><span>Service design</span><span>✦</span>
+      <span>Consumer insights</span><i></i><span>Market research</span><i></i><span>UX research</span><i></i><span>Product</span><i></i><span>Digital strategy</span><i></i><span>Cross-cultural insights</span><i></i><span>Service design</span><i></i>
     </div>
   </div>
 
@@ -834,20 +837,6 @@ details.sect[open]>summary .aside::after{content:" · click to collapse"}
     </div>
     </details>
   </section>
-
-  <section>
-    <div class="head"><h2>My impact at a glance</h2><span class="aside">Tokopedia, 2019 – 2024</span></div>
-    <div class="panel">
-      <div class="stats">
-        <div class="stat"><div class="n">7+</div><div class="l">Years</div><div class="s">in Product and UX</div></div>
-        <div class="stat"><div class="n">220K</div><div class="l">Affiliate users</div><div class="s">up from 4.1k, target was 40k</div></div>
-        <div class="stat"><div class="n">26%</div><div class="l">Home TIV/session</div><div class="s">lift after team alignment</div></div>
-        <div class="stat"><div class="n">6</div><div class="l">Researchers led</div><div class="s">plus 2 coordinators</div></div>
-      </div>
-    </div>
-  </section>
-
-
 
   <section>
     <div class="head"><h2>How I work</h2><span class="aside">What I believe in</span></div>
@@ -1050,6 +1039,8 @@ details.sect[open]>summary .aside::after{content:" · click to collapse"}
       </div>
     </div>
   </section>
+
+  </main>
 
   <footer><span>Ananda Nadya · Portfolio 2026 · Last updated 7 December 2026</span><a href="#top">Back to top ↑</a></footer>
 </div>
@@ -1300,6 +1291,7 @@ details.sect[open]>summary .aside::after{content:" · click to collapse"}
     <div id="modal-body"></div>
   </div>
 </div>
+<script>(function(){var t=document.querySelector(".marquee-track");if(!t)return;var c=t.cloneNode(true);while(c.firstChild)t.appendChild(c.firstChild);})();</script>
 <script>
 (function () {
   var btn = document.getElementById('copy');
