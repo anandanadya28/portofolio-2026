@@ -817,6 +817,19 @@ main section>.head+.panel,main section>.panel+.panel{margin-top:0}
 #work .champs .pcard>p{font-size:14.5px;line-height:1.4;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 #work .champs .pcard .big{display:inline-block;font-size:28px;line-height:1;margin:10px 8px 0 0;vertical-align:baseline}
 #work .champs .pcard .bigl{display:inline;font-size:13px;color:var(--muted)}
+
+/* v146: How I work / How I use AI cards show the title and a faded hint; hover, focus or tap reveals the rest */
+main .three{align-items:start}
+main .three .pcard{position:relative;cursor:pointer;padding:22px 24px 26px;transition:box-shadow .3s var(--ease-out),transform .3s var(--ease-out)}
+main .three .pcard h3{font-size:22px;margin:0}
+main .three .pcard p{margin:8px 0 0;max-height:2.9em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 0%,#000 25%,transparent 95%);mask-image:linear-gradient(#000 0%,#000 25%,transparent 95%);transition:max-height .5s var(--ease-out)}
+main .three .pcard::after{content:"+";position:absolute;right:14px;top:12px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:17px;line-height:1;background:rgba(23,22,15,.1);transition:transform .3s var(--ease-out)}
+main .three .pcard:nth-child(3n+3)::after{background:rgba(245,240,231,.18)}
+@media (hover:hover){main .three .pcard:hover p{max-height:30em;-webkit-mask-image:none;mask-image:none}main .three .pcard:hover::after{transform:rotate(45deg)}}
+main .three .pcard.is-open p,main .three .pcard:focus-visible p{max-height:30em;-webkit-mask-image:none;mask-image:none}
+main .three .pcard.is-open::after{transform:rotate(45deg)}
+main .three .pcard:focus-visible{outline:2px solid var(--accent);outline-offset:8px}
+@media (prefers-reduced-motion:reduce){main .three .pcard p,main .three .pcard::after{transition:none}}
 </style>
 
 <div class="wrap">
@@ -1675,5 +1688,13 @@ main section>.head+.panel,main section>.panel+.panel{margin-top:0}
     e.classList.add('rv-in');setTimeout(function(){e.classList.remove('rv','rv-in');e.style.transitionDelay='';},1100);});},{rootMargin:'0px 0px -6% 0px',threshold:0.05});
   els.forEach(function(e){e.classList.add('rv');io.observe(e);});
 })();
+</script>
+<script>
+(function(){document.querySelectorAll('main .three .pcard').forEach(function(c){
+c.setAttribute('tabindex','0');c.setAttribute('role','button');c.setAttribute('aria-expanded','false');
+function t(){var o=c.classList.toggle('is-open');c.setAttribute('aria-expanded',o?'true':'false')}
+c.addEventListener('click',function(e){if(e.target.closest('a'))return;t()});
+c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}});
+});})();
 </script>
 </body></html>
