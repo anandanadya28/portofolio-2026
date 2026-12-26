@@ -797,6 +797,26 @@ main section>.head+.panel,main section>.panel+.panel{margin-top:0}
 .acc .lg{box-sizing:border-box;overflow:hidden;position:relative;padding:0!important;box-shadow:none!important}
 .acc .lg img{position:absolute;inset:6px;width:calc(100% - 12px)!important;height:calc(100% - 12px)!important;max-width:none!important;max-height:none!important;object-fit:contain;display:block}
 @media (max-width:800px){.acc .lg img{inset:5px;width:calc(100% - 10px)!important;height:calc(100% - 10px)!important}}
+
+/* v145: compact champion cards (about half the height): thumbnail, title, one-line summary, key number */
+#work .rm p+p,#work .pq,#work .tags .tag,#work .proj>.btn,#work .proj>div>.btn{display:none}
+#work .rm{margin-top:8px}#work .rm p{font-size:14px;margin:0}
+#work .proj.feature{gap:26px;padding:22px 26px;align-items:center}
+#work .proj.feature .shot.wide{aspect-ratio:16/10;max-height:250px;width:100%}
+#work .proj.feature .shot.wide img{object-fit:cover;object-position:top center}
+#work .proj.feature h3{font-size:clamp(24px,2.6vw,32px)}
+#work .proj.feature .sum{font-size:16px;margin:8px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#work .proj.feature .tags{margin-bottom:8px}
+#work .proj.feature .metarow{margin:0 0 6px}
+#work .champs .pcard{padding:14px 14px 18px;gap:0}
+#work .champs .pcard .thumb.art{margin-bottom:10px;border-radius:12px}
+#work .champs .pcard .thumb.art>img{aspect-ratio:16/10;max-height:190px}
+#work .champs .pcard .metarow{margin:0 0 4px}
+#work .champs .pcard .when{font-size:13px;margin:0 0 4px}
+#work .champs .pcard h3{font-size:20px;line-height:1.2;margin:0 0 6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#work .champs .pcard>p{font-size:14.5px;line-height:1.4;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#work .champs .pcard .big{display:inline-block;font-size:28px;line-height:1;margin:10px 8px 0 0;vertical-align:baseline}
+#work .champs .pcard .bigl{display:inline;font-size:13px;color:var(--muted)}
 </style>
 
 <div class="wrap">
