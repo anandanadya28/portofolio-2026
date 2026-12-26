@@ -830,6 +830,18 @@ main .three .pcard.is-open p,main .three .pcard:focus-visible p{max-height:30em;
 main .three .pcard.is-open::after{transform:rotate(45deg)}
 main .three .pcard:focus-visible{outline:2px solid var(--accent);outline-offset:8px}
 @media (prefers-reduced-motion:reduce){main .three .pcard p,main .three .pcard::after{transition:none}}
+
+/* v147: same heading size everywhere, tighter spacing between sections */
+#testimonials .head h2{font-size:28px}
+#testimonials .head .aside.tl{font-size:16px}
+main section{padding-top:36px}
+main .head{padding-top:18px;margin-bottom:16px}
+#testimonials .head{padding-top:18px;margin-bottom:10px}
+#other-work,#leadership{padding-top:0}
+details.sect>summary.head{padding-top:18px;padding-bottom:6px}
+main .marquee{margin-block:6px}
+.glance{margin-bottom:14px}
+@media (max-width:720px){main section{padding-top:28px}}
 </style>
 
 <div class="wrap">
