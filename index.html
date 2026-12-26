@@ -208,6 +208,10 @@ footer { padding-block: 40px 32px; color: var(--muted); font-size: 14px; display
 .fig figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
 .bags { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .bags img { aspect-ratio: 1 / 1; object-fit: cover; }
+.bags2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.bags-cap{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.fig-links{display:grid;gap:4px;margin:10px 0 0;font-size:14px}
+.fig-links a{color:var(--accent-text);text-decoration:underline;text-underline-offset:3px;width:fit-content}
 .lead-line { font-family: var(--font-display); font-size: clamp(20px, 2.6vw, 26px); line-height: 1.25; margin-bottom: 22px; max-width: 30em; }
 blockquote.pq { margin: 6px 0 0; padding: 14px 16px; border-radius: 14px; background: var(--panel); font-size: 15px; color: var(--ink); }
 blockquote.pq cite { display: block; margin-top: 6px; font-style: normal; font-size: 13px; color: var(--muted); }
@@ -1091,7 +1095,7 @@ details.sect[open]>summary .aside::after{content:" · click to collapse"}
 
   </main>
 
-  <footer><span>Ananda Nadya · Portfolio 2026 · Last updated 24 December 2026</span><a href="#top">Back to top ↑</a></footer>
+  <footer><span>Ananda Nadya · Portfolio 2026 · Last updated 27 December 2026</span><a href="#top">Back to top ↑</a></footer>
 </div>
 
 <template id="t-contact" data-title="Let’s talk" data-when="Contact"><div class="panel"><ul class="contact-list"><li><span class="cl">Email</span><a class="cv" href="mailto:anandanadya28@gmail.com">anandanadya28@gmail.com</a><button type="button" class="cp" data-copy="anandanadya28@gmail.com">Copy</button></li><li><span class="cl">LinkedIn</span><a class="cv" href="https://www.linkedin.com/in/anandanadya/" target="_blank" rel="noopener noreferrer">linkedin.com/in/anandanadya</a><button type="button" class="cp" data-copy="https://www.linkedin.com/in/anandanadya/">Copy</button></li></ul></div></template>
@@ -1187,15 +1191,15 @@ details.sect[open]>summary .aside::after{content:" · click to collapse"}
 
     <div class="panel" style="margin-bottom:18px">
       <div class="figs">
-        <figure class="fig"><img loading="lazy" decoding="async" alt="Sign-up and home screens of the localised Food Surprise Bag prototype" src="media/62e1c443ac.webp"><figcaption>The localised FSB prototype shown as the pre-task, built with Figma AI.</figcaption></figure>
+        <figure class="fig"><img loading="lazy" decoding="async" alt="Sign-up and home screens of the localised Food Surprise Bag prototype" src="media/62e1c443ac.webp"><figcaption>The localised FSB prototype shown as the pre-task, built with Figma AI.</figcaption><p class="fig-links"><a href="https://www.figma.com/make/nWltfu8olmKuAZ4WGNXRYU/New-User-Sign-Up-Interface?node-id=0-1&amp;t=76yOZaNxjhxA1MwR-1" target="_blank" rel="noopener">Left screen: Sign-up and welcome page ↗</a><a href="https://www.figma.com/make/9hSjWXNjQrv4cuB4ifjdq8/FSB-Indonesia-main-menu-mockup?node-id=0-1&amp;t=lDFdkUFegIi39un2-1" target="_blank" rel="noopener">Right screen: Explore and buy a surprise food bag ↗</a></p></figure>
         <div>
-          <div class="bags">
+          <div class="bags bags2">
             <figure class="fig"><img loading="lazy" decoding="async" alt="Ready-to-eat surprise bag" src="media/9d15e7ee4d.webp"></figure>
             <figure class="fig"><img loading="lazy" decoding="async" alt="Bread and pastry surprise bag" src="media/51c336d81f.webp"></figure>
             <figure class="fig"><img loading="lazy" decoding="async" alt="Fresh produce surprise bag" src="media/4aae88f9ea.webp"></figure>
             <figure class="fig"><img loading="lazy" decoding="async" alt="Dry food surprise bag" src="media/0fc63f8970.webp"></figure>
           </div>
-          <p class="fig" style="margin-top:10px"><span style="font-size:14px;color:var(--muted)">The physical Surprise Bags shown in the sessions: ready-to-eat, bread and pastry, fresh produce and dry food.</span></p>
+          <p class="bags-cap">The physical Surprise Bags shown in the sessions: ready-to-eat, bread and pastry, fresh produce and dry food.</p>
         </div>
       </div>
     </div>
