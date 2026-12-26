@@ -792,6 +792,11 @@ main section>.head+.panel,main section>.panel+.panel{margin-top:0}
 .open-hint{margin:14px 0 0;font-size:14px;color:var(--accent-text);font-weight:500}
 @media (max-width:720px){:root{--gap:22px}}
 
+
+/* v144: logos always sit inside their rectangle */
+.acc .lg{box-sizing:border-box;overflow:hidden;position:relative;padding:0!important;box-shadow:none!important}
+.acc .lg img{position:absolute;inset:6px;width:calc(100% - 12px)!important;height:calc(100% - 12px)!important;max-width:none!important;max-height:none!important;object-fit:contain;display:block}
+@media (max-width:800px){.acc .lg img{inset:5px;width:calc(100% - 10px)!important;height:calc(100% - 10px)!important}}
 </style>
 
 <div class="wrap">
